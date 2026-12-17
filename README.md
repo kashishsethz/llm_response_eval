@@ -104,6 +104,3 @@ For fair comparisons, use the same prompt and reference text for each model in a
 - Add adversarial and multi-step questions.
 - Track changes in results when prompts, models, or rubric definitions change.
 
-## Purpose
-
-This repository is a practical demonstration of structured LLM response evaluation, factual grounding, and rubric-based analysis. It emphasizes transparent criteria and documented reasoning rather than claiming a comprehensive model benchmark.
